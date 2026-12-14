@@ -1,0 +1,1774 @@
+{
+  "name": "2027학년도 수능 영어 기출 어휘 442",
+  "description": "2027학년도 대학수학능력시험 영어 영역 18~45번(독해) 지문에 나온 어휘 442개. 문항 번호 순으로 배열했고 숙어·구동사·연어 포함. 같은 단어가 여러 지문에 나오면 뜻을 합쳐 한 번만 수록",
+  "words": [
+    {
+      "w": "relaxing",
+      "m": "편안한"
+    },
+    {
+      "w": "facility",
+      "m": "시설"
+    },
+    {
+      "w": "welcome",
+      "m": "따뜻하게 맞이하다"
+    },
+    {
+      "w": "in ages",
+      "m": "오랜만에"
+    },
+    {
+      "w": "purchase",
+      "m": "구입하다; 구매"
+    },
+    {
+      "w": "look forward to ~ing",
+      "m": "~하기를 기대[고대]하다"
+    },
+    {
+      "w": "stare at",
+      "m": "~을 바라보다"
+    },
+    {
+      "w": "mixture",
+      "m": "반죽, 혼합물"
+    },
+    {
+      "w": "rise",
+      "m": "(반죽 등이) 부풀어 오르다"
+    },
+    {
+      "w": "sigh",
+      "m": "한숨을 쉬다"
+    },
+    {
+      "w": "frown",
+      "m": "찌푸린 얼굴"
+    },
+    {
+      "w": "spoonful",
+      "m": "한 숟가락(의 양)"
+    },
+    {
+      "w": "widen",
+      "m": "커지다, 넓어지다"
+    },
+    {
+      "w": "pound",
+      "m": "(심장이) 두근거리다"
+    },
+    {
+      "w": "exclaim",
+      "m": "외치다"
+    },
+    {
+      "w": "eagerly",
+      "m": "아주 신나게, 열렬히"
+    },
+    {
+      "w": "wildlife",
+      "m": "야생동물"
+    },
+    {
+      "w": "a great deal of",
+      "m": "많은"
+    },
+    {
+      "w": "patience",
+      "m": "인내심"
+    },
+    {
+      "w": "confidence",
+      "m": "자신감"
+    },
+    {
+      "w": "precision",
+      "m": "정밀함"
+    },
+    {
+      "w": "preparedness",
+      "m": "준비성"
+    },
+    {
+      "w": "subject",
+      "m": "(사진의) 피사체, 대상"
+    },
+    {
+      "w": "anticipate",
+      "m": "예측하다"
+    },
+    {
+      "w": "incredible",
+      "m": "놀라운, 믿기 힘든"
+    },
+    {
+      "w": "migration",
+      "m": "이동, 이주"
+    },
+    {
+      "w": "momentous",
+      "m": "중대한"
+    },
+    {
+      "w": "genuine",
+      "m": "진정한"
+    },
+    {
+      "w": "capture",
+      "m": "포착하다"
+    },
+    {
+      "w": "likelihood",
+      "m": "가능성"
+    },
+    {
+      "w": "treat ~ like …",
+      "m": "~를 …처럼 취급하다"
+    },
+    {
+      "w": "seal",
+      "m": "밀봉하다"
+    },
+    {
+      "w": "tightly",
+      "m": "철저히, 단단히"
+    },
+    {
+      "w": "instinct",
+      "m": "본능, 직감"
+    },
+    {
+      "w": "make sense",
+      "m": "일리가 있다"
+    },
+    {
+      "w": "operational",
+      "m": "운영상의"
+    },
+    {
+      "w": "insight",
+      "m": "통찰"
+    },
+    {
+      "w": "proprietary",
+      "m": "독점적인"
+    },
+    {
+      "w": "competitive advantage",
+      "m": "경쟁 우위"
+    },
+    {
+      "w": "logic",
+      "m": "논리"
+    },
+    {
+      "w": "obstacle",
+      "m": "장애물"
+    },
+    {
+      "w": "primarily",
+      "m": "주로"
+    },
+    {
+      "w": "in real time",
+      "m": "실시간으로, 동시에"
+    },
+    {
+      "w": "hold on to",
+      "m": "~을 붙들고 있다"
+    },
+    {
+      "w": "safeguard",
+      "m": "보호하다"
+    },
+    {
+      "w": "asset",
+      "m": "자산"
+    },
+    {
+      "w": "anchor",
+      "m": "닻"
+    },
+    {
+      "w": "deliberate",
+      "m": "신중한, 의도적인"
+    },
+    {
+      "w": "objective",
+      "m": "목표; 객관적인"
+    },
+    {
+      "w": "for its own sake",
+      "m": "그 자체를 위해서"
+    },
+    {
+      "w": "edge",
+      "m": "우위"
+    },
+    {
+      "w": "observation",
+      "m": "관찰"
+    },
+    {
+      "w": "obviously",
+      "m": "분명히"
+    },
+    {
+      "w": "beforehand",
+      "m": "미리"
+    },
+    {
+      "w": "precise",
+      "m": "정확한"
+    },
+    {
+      "w": "hold for",
+      "m": "~에 적용되다"
+    },
+    {
+      "w": "that is to say",
+      "m": "다시 말해서"
+    },
+    {
+      "w": "efficient",
+      "m": "효율적인"
+    },
+    {
+      "w": "in the sense that",
+      "m": "~라는 점에서"
+    },
+    {
+      "w": "reading matter",
+      "m": "읽을거리"
+    },
+    {
+      "w": "definite",
+      "m": "분명한, 명확한"
+    },
+    {
+      "w": "fix",
+      "m": "곤경"
+    },
+    {
+      "w": "eagerness",
+      "m": "열망"
+    },
+    {
+      "w": "retentive",
+      "m": "기억력이 좋은"
+    },
+    {
+      "w": "inseparable",
+      "m": "떼어 놓을 수 없는"
+    },
+    {
+      "w": "inform",
+      "m": "영향을 미치다"
+    },
+    {
+      "w": "thrive",
+      "m": "번성하다"
+    },
+    {
+      "w": "challenging",
+      "m": "힘든, 어려운, 도전적인"
+    },
+    {
+      "w": "body plan",
+      "m": "(생물의) 체제, 생물의 몸의 기본 형식"
+    },
+    {
+      "w": "pass down",
+      "m": "~을 물려주다"
+    },
+    {
+      "w": "harsh",
+      "m": "혹독한, 가혹한"
+    },
+    {
+      "w": "tough",
+      "m": "거친, 힘든"
+    },
+    {
+      "w": "coat",
+      "m": "외피"
+    },
+    {
+      "w": "armor",
+      "m": "갑옷"
+    },
+    {
+      "w": "radish",
+      "m": "무"
+    },
+    {
+      "w": "live through",
+      "m": "~을 겪고 살아남다"
+    },
+    {
+      "w": "destructive",
+      "m": "파괴적인"
+    },
+    {
+      "w": "extra-scratchy",
+      "m": "유난히 까끌까끌한"
+    },
+    {
+      "w": "preload",
+      "m": "미리 장전하다"
+    },
+    {
+      "w": "defensive",
+      "m": "방어용의"
+    },
+    {
+      "w": "keep away",
+      "m": "~을 막아내다, 가까이 오지 못하게 하다"
+    },
+    {
+      "w": "end up ~ing",
+      "m": "결국 ~하게 되다"
+    },
+    {
+      "w": "offspring",
+      "m": "자식"
+    },
+    {
+      "w": "caterpillar",
+      "m": "나비 · 나방 등의 유충; 애벌레"
+    },
+    {
+      "w": "demand",
+      "m": "수요"
+    },
+    {
+      "w": "out of season",
+      "m": "제철이 아닌"
+    },
+    {
+      "w": "globalization",
+      "m": "세계화"
+    },
+    {
+      "w": "produce",
+      "m": "농산물"
+    },
+    {
+      "w": "transportation",
+      "m": "운송, 수송"
+    },
+    {
+      "w": "community gardening",
+      "m": "공동체 텃밭 가꾸기"
+    },
+    {
+      "w": "locally",
+      "m": "현지에서"
+    },
+    {
+      "w": "have access to",
+      "m": "~을 구할 수 있다"
+    },
+    {
+      "w": "exotic",
+      "m": "이국적인"
+    },
+    {
+      "w": "tropical",
+      "m": "열대의"
+    },
+    {
+      "w": "import",
+      "m": "수입품"
+    },
+    {
+      "w": "projection",
+      "m": "예측"
+    },
+    {
+      "w": "distributor",
+      "m": "유통업자"
+    },
+    {
+      "w": "operation",
+      "m": "작업, 과정"
+    },
+    {
+      "w": "efficiently",
+      "m": "효율적으로"
+    },
+    {
+      "w": "effectively",
+      "m": "효과적으로"
+    },
+    {
+      "w": "ironically",
+      "m": "역설적이게도"
+    },
+    {
+      "w": "define",
+      "m": "정의하다"
+    },
+    {
+      "w": "daytime",
+      "m": "낮의, 주간의"
+    },
+    {
+      "w": "temperature",
+      "m": "기온, 온도"
+    },
+    {
+      "w": "reach",
+      "m": "~에 이르다"
+    },
+    {
+      "w": "respectively",
+      "m": "각각"
+    },
+    {
+      "w": "renowned",
+      "m": "저명한"
+    },
+    {
+      "w": "biologist",
+      "m": "생물학자"
+    },
+    {
+      "w": "primate",
+      "m": "영장류"
+    },
+    {
+      "w": "vervet monkey",
+      "m": "버빗원숭이(긴꼬리원숭이의 일종)"
+    },
+    {
+      "w": "baboon",
+      "m": "개코원숭이"
+    },
+    {
+      "w": "originally",
+      "m": "처음에는, 원래"
+    },
+    {
+      "w": "fieldwork",
+      "m": "현장 연구"
+    },
+    {
+      "w": "subsequently",
+      "m": "그 후에"
+    },
+    {
+      "w": "doctoral degree",
+      "m": "박사 학위"
+    },
+    {
+      "w": "zoology",
+      "m": "동물학"
+    },
+    {
+      "w": "alarm call",
+      "m": "경고음"
+    },
+    {
+      "w": "predator",
+      "m": "포식자"
+    },
+    {
+      "w": "leopard",
+      "m": "표범"
+    },
+    {
+      "w": "carry out",
+      "m": "수행하다; ~을 실행하다"
+    },
+    {
+      "w": "describe",
+      "m": "설명하다"
+    },
+    {
+      "w": "influence",
+      "m": "영향"
+    },
+    {
+      "w": "graduate student",
+      "m": "대학원생"
+    },
+    {
+      "w": "mentor",
+      "m": "지도하다"
+    },
+    {
+      "w": "distinguished",
+      "m": "두각을 나타내는"
+    },
+    {
+      "w": "championship",
+      "m": "선수권 대회"
+    },
+    {
+      "w": "host",
+      "m": "개최하다, 주최하다"
+    },
+    {
+      "w": "compete",
+      "m": "겨루다, 출전하다"
+    },
+    {
+      "w": "resident",
+      "m": "거주자, 주민"
+    },
+    {
+      "w": "participant",
+      "m": "참가자"
+    },
+    {
+      "w": "memorize",
+      "m": "암기하다"
+    },
+    {
+      "w": "random",
+      "m": "무작위의"
+    },
+    {
+      "w": "exact",
+      "m": "정확한"
+    },
+    {
+      "w": "register",
+      "m": "등록하다"
+    },
+    {
+      "w": "in person",
+      "m": "직접"
+    },
+    {
+      "w": "fix-it",
+      "m": "수리의, 수리를 하는"
+    },
+    {
+      "w": "community",
+      "m": "지역 사회"
+    },
+    {
+      "w": "expert",
+      "m": "전문가"
+    },
+    {
+      "w": "pre-registration",
+      "m": "사전 등록"
+    },
+    {
+      "w": "exchange",
+      "m": "교환"
+    },
+    {
+      "w": "participation fee",
+      "m": "참가비"
+    },
+    {
+      "w": "tendency",
+      "m": "경향"
+    },
+    {
+      "w": "correspond to",
+      "m": "~와 일치하다"
+    },
+    {
+      "w": "belief",
+      "m": "신념"
+    },
+    {
+      "w": "evidence",
+      "m": "증거"
+    },
+    {
+      "w": "eventually",
+      "m": "결국"
+    },
+    {
+      "w": "turn out to be",
+      "m": "~인 것으로 판명되다"
+    },
+    {
+      "w": "assumption",
+      "m": "가정"
+    },
+    {
+      "w": "underlie",
+      "m": "~의 바탕이 되다; 기저를 이루다"
+    },
+    {
+      "w": "largely",
+      "m": "주로"
+    },
+    {
+      "w": "subjective",
+      "m": "주관적인"
+    },
+    {
+      "w": "existing",
+      "m": "기존의"
+    },
+    {
+      "w": "entertain",
+      "m": "(생각을) 품다"
+    },
+    {
+      "w": "reexamine",
+      "m": "재검토하다"
+    },
+    {
+      "w": "alternative",
+      "m": "다른, 대안적인; 대안"
+    },
+    {
+      "w": "inspire",
+      "m": "~할 마음이 들게 하다"
+    },
+    {
+      "w": "go about ~ing",
+      "m": "~하기 시작하다"
+    },
+    {
+      "w": "reflectively",
+      "m": "성찰적으로"
+    },
+    {
+      "w": "adjust",
+      "m": "조정하다"
+    },
+    {
+      "w": "tempting",
+      "m": "매력적인"
+    },
+    {
+      "w": "consistent with",
+      "m": "~와 일치하는"
+    },
+    {
+      "w": "considerably",
+      "m": "상당히"
+    },
+    {
+      "w": "objectify",
+      "m": "객관화하다"
+    },
+    {
+      "w": "critically",
+      "m": "비판적으로"
+    },
+    {
+      "w": "collective",
+      "m": "집단"
+    },
+    {
+      "w": "intelligent",
+      "m": "지적인"
+    },
+    {
+      "w": "singly",
+      "m": "개별적으로"
+    },
+    {
+      "w": "crowd intelligence",
+      "m": "집단 지성"
+    },
+    {
+      "w": "literature",
+      "m": "문헌"
+    },
+    {
+      "w": "reliable",
+      "m": "신뢰할 만한"
+    },
+    {
+      "w": "fashion",
+      "m": "방식"
+    },
+    {
+      "w": "happen to do",
+      "m": "우연히 ~하다"
+    },
+    {
+      "w": "nonadditive",
+      "m": "비가산적인"
+    },
+    {
+      "w": "cathedral",
+      "m": "대성당"
+    },
+    {
+      "w": "trial-and-error",
+      "m": "시행착오"
+    },
+    {
+      "w": "transgenerational",
+      "m": "세대 간의"
+    },
+    {
+      "w": "sustainment",
+      "m": "유지"
+    },
+    {
+      "w": "discipline",
+      "m": "분야"
+    },
+    {
+      "w": "aspect",
+      "m": "측면"
+    },
+    {
+      "w": "predominantly",
+      "m": "주로"
+    },
+    {
+      "w": "minimize",
+      "m": "최소화하다"
+    },
+    {
+      "w": "accidental",
+      "m": "우발적인, 우연한"
+    },
+    {
+      "w": "activation",
+      "m": "작동"
+    },
+    {
+      "w": "operator",
+      "m": "조작자"
+    },
+    {
+      "w": "come into contact with",
+      "m": "~와 접촉하다"
+    },
+    {
+      "w": "resistance",
+      "m": "저항"
+    },
+    {
+      "w": "in turn",
+      "m": "결국"
+    },
+    {
+      "w": "activate",
+      "m": "작동시키다"
+    },
+    {
+      "w": "barrier",
+      "m": "차단벽, 장벽"
+    },
+    {
+      "w": "frequently",
+      "m": "자주"
+    },
+    {
+      "w": "protective",
+      "m": "보호하는; 보호 기능을 하는"
+    },
+    {
+      "w": "lock ~ into position",
+      "m": "~을 제자리에 고정하다"
+    },
+    {
+      "w": "operate",
+      "m": "작동시키다"
+    },
+    {
+      "w": "sequence",
+      "m": "일련, 연속"
+    },
+    {
+      "w": "go through",
+      "m": "~을 거치다"
+    },
+    {
+      "w": "reconsider",
+      "m": "재고하다"
+    },
+    {
+      "w": "recess",
+      "m": "오목한 곳에 두다"
+    },
+    {
+      "w": "virtual reality",
+      "m": "가상 현실"
+    },
+    {
+      "w": "shorten",
+      "m": "축약하다"
+    },
+    {
+      "w": "simulated",
+      "m": "모의의"
+    },
+    {
+      "w": "three-dimensional",
+      "m": "3차원의"
+    },
+    {
+      "w": "linear",
+      "m": "선형적인"
+    },
+    {
+      "w": "separate",
+      "m": "분리된"
+    },
+    {
+      "w": "finite",
+      "m": "한정된"
+    },
+    {
+      "w": "animated",
+      "m": "움직이게 만들어진"
+    },
+    {
+      "w": "specialized",
+      "m": "특수한"
+    },
+    {
+      "w": "curate",
+      "m": "기획하다"
+    },
+    {
+      "w": "engaging",
+      "m": "매력적인"
+    },
+    {
+      "w": "spectacular",
+      "m": "장관을 이루는"
+    },
+    {
+      "w": "close-up",
+      "m": "클로즈업된, 근접 촬영의"
+    },
+    {
+      "w": "convey",
+      "m": "전달하다"
+    },
+    {
+      "w": "not necessarily",
+      "m": "반드시 ~은 아닌"
+    },
+    {
+      "w": "emerge",
+      "m": "나타나다"
+    },
+    {
+      "w": "immerse",
+      "m": "몰두하게 하다"
+    },
+    {
+      "w": "obvious",
+      "m": "명백한, 분명한"
+    },
+    {
+      "w": "evidently",
+      "m": "분명히"
+    },
+    {
+      "w": "needful",
+      "m": "필요가 있는, 필요한"
+    },
+    {
+      "w": "demonstrate",
+      "m": "입증하다, 증명하다"
+    },
+    {
+      "w": "absolute",
+      "m": "절대적인"
+    },
+    {
+      "w": "a function of",
+      "m": "~에서 생겨나는 것"
+    },
+    {
+      "w": "conceal",
+      "m": "숨기다"
+    },
+    {
+      "w": "principle",
+      "m": "원리, 원칙"
+    },
+    {
+      "w": "noticeable",
+      "m": "뚜렷한, 눈에 띄는"
+    },
+    {
+      "w": "significant",
+      "m": "상당한"
+    },
+    {
+      "w": "conformity",
+      "m": "순응"
+    },
+    {
+      "w": "assert",
+      "m": "주장하다"
+    },
+    {
+      "w": "on the face of the earth",
+      "m": "지구상에"
+    },
+    {
+      "w": "grant",
+      "m": "부여하다"
+    },
+    {
+      "w": "establish",
+      "m": "설립하다"
+    },
+    {
+      "w": "ensure",
+      "m": "보장하다; 확실하게 하다"
+    },
+    {
+      "w": "anthropologist",
+      "m": "인류학자"
+    },
+    {
+      "w": "corollary",
+      "m": "논리적 귀결"
+    },
+    {
+      "w": "turn to",
+      "m": "~에 의지하다"
+    },
+    {
+      "w": "essentially",
+      "m": "본질적으로"
+    },
+    {
+      "w": "notion",
+      "m": "개념"
+    },
+    {
+      "w": "necessary",
+      "m": "필수의, 필요한"
+    },
+    {
+      "w": "element",
+      "m": "요소"
+    },
+    {
+      "w": "sign",
+      "m": "징후"
+    },
+    {
+      "w": "overstep",
+      "m": "넘어서다, 넘다"
+    },
+    {
+      "w": "be unaware of",
+      "m": "~을 모르다"
+    },
+    {
+      "w": "architecture",
+      "m": "건축"
+    },
+    {
+      "w": "sculpture",
+      "m": "조각"
+    },
+    {
+      "w": "painting",
+      "m": "회화"
+    },
+    {
+      "w": "fundamental",
+      "m": "기본의"
+    },
+    {
+      "w": "composition",
+      "m": "구도"
+    },
+    {
+      "w": "arrange",
+      "m": "배열하다"
+    },
+    {
+      "w": "proportion",
+      "m": "비율"
+    },
+    {
+      "w": "respective",
+      "m": "각각의"
+    },
+    {
+      "w": "pleasing",
+      "m": "기분 좋은"
+    },
+    {
+      "w": "perceive",
+      "m": "지각하다"
+    },
+    {
+      "w": "mysterious",
+      "m": "이해하기 힘든, 신비로운"
+    },
+    {
+      "w": "imply",
+      "m": "내포하다"
+    },
+    {
+      "w": "duration",
+      "m": "지속 시간"
+    },
+    {
+      "w": "pictorial",
+      "m": "회화적인, 회화의"
+    },
+    {
+      "w": "assume the form of",
+      "m": "~라는 형태를 띠다"
+    },
+    {
+      "w": "successively",
+      "m": "연속적으로"
+    },
+    {
+      "w": "luminosity",
+      "m": "밝기"
+    },
+    {
+      "w": "widespread",
+      "m": "광범위한"
+    },
+    {
+      "w": "combination",
+      "m": "결합"
+    },
+    {
+      "w": "sociocultural",
+      "m": "사회문화적인"
+    },
+    {
+      "w": "factor",
+      "m": "요인"
+    },
+    {
+      "w": "strengthening",
+      "m": "강화"
+    },
+    {
+      "w": "infrastructure",
+      "m": "기반 시설"
+    },
+    {
+      "w": "improvement",
+      "m": "향상"
+    },
+    {
+      "w": "high-resolution",
+      "m": "고해상도"
+    },
+    {
+      "w": "smooth",
+      "m": "원활한"
+    },
+    {
+      "w": "advanced",
+      "m": "향상된"
+    },
+    {
+      "w": "transform",
+      "m": "변화시키다"
+    },
+    {
+      "w": "enormously",
+      "m": "매우"
+    },
+    {
+      "w": "reflect",
+      "m": "반영하다"
+    },
+    {
+      "w": "professional",
+      "m": "전문적인"
+    },
+    {
+      "w": "dimension",
+      "m": "차원"
+    },
+    {
+      "w": "sponsorship",
+      "m": "후원"
+    },
+    {
+      "w": "revenue",
+      "m": "수익"
+    },
+    {
+      "w": "sense of belonging",
+      "m": "소속감"
+    },
+    {
+      "w": "attraction",
+      "m": "매력 요인"
+    },
+    {
+      "w": "generation",
+      "m": "세대"
+    },
+    {
+      "w": "food chain",
+      "m": "먹이사슬"
+    },
+    {
+      "w": "disastrous",
+      "m": "재앙적인"
+    },
+    {
+      "w": "consequence",
+      "m": "영향, 결과"
+    },
+    {
+      "w": "disgusted",
+      "m": "혐오감을 느끼는"
+    },
+    {
+      "w": "prospect",
+      "m": "생각, 전망, 가능성"
+    },
+    {
+      "w": "odd",
+      "m": "이상한"
+    },
+    {
+      "w": "external",
+      "m": "외부의"
+    },
+    {
+      "w": "ancestor",
+      "m": "조상"
+    },
+    {
+      "w": "norm",
+      "m": "일반적인 것"
+    },
+    {
+      "w": "make up",
+      "m": "~을 차지하다"
+    },
+    {
+      "w": "roughly",
+      "m": "대략적으로; 대략"
+    },
+    {
+      "w": "population",
+      "m": "인구"
+    },
+    {
+      "w": "regularly",
+      "m": "정기적으로"
+    },
+    {
+      "w": "practice",
+      "m": "관행"
+    },
+    {
+      "w": "approximately",
+      "m": "대략"
+    },
+    {
+      "w": "beetle grub",
+      "m": "딱정벌레 유충"
+    },
+    {
+      "w": "wasp",
+      "m": "말벌"
+    },
+    {
+      "w": "moth pupae",
+      "m": "나방 번데기"
+    },
+    {
+      "w": "stink bug",
+      "m": "노린재"
+    },
+    {
+      "w": "cricket",
+      "m": "귀뚜라미"
+    },
+    {
+      "w": "estimate",
+      "m": "추정하다"
+    },
+    {
+      "w": "consumption",
+      "m": "섭취; 소비"
+    },
+    {
+      "w": "privately",
+      "m": "사적으로"
+    },
+    {
+      "w": "prawn",
+      "m": "참새우"
+    },
+    {
+      "w": "segment",
+      "m": "분절하다"
+    },
+    {
+      "w": "skeleton",
+      "m": "골격"
+    },
+    {
+      "w": "origin",
+      "m": "기원"
+    },
+    {
+      "w": "conceptually",
+      "m": "개념적으로"
+    },
+    {
+      "w": "the privileged",
+      "m": "특권층"
+    },
+    {
+      "w": "display",
+      "m": "보여주다, 전시"
+    },
+    {
+      "w": "cognitive",
+      "m": "인지적인"
+    },
+    {
+      "w": "acquisition",
+      "m": "획득"
+    },
+    {
+      "w": "rare",
+      "m": "희귀한"
+    },
+    {
+      "w": "confirm",
+      "m": "확인해 주다"
+    },
+    {
+      "w": "mediate",
+      "m": "매개하다"
+    },
+    {
+      "w": "index",
+      "m": "나타내다, 가리키다"
+    },
+    {
+      "w": "proprietor",
+      "m": "소유자"
+    },
+    {
+      "w": "domain",
+      "m": "영역"
+    },
+    {
+      "w": "inferior",
+      "m": "열등한"
+    },
+    {
+      "w": "pay one's respects to",
+      "m": "~에 경의를 표하다"
+    },
+    {
+      "w": "acknowledge",
+      "m": "인정하다"
+    },
+    {
+      "w": "status",
+      "m": "지위"
+    },
+    {
+      "w": "evolution",
+      "m": "진화"
+    },
+    {
+      "w": "structure",
+      "m": "구조"
+    },
+    {
+      "w": "fundamentally",
+      "m": "근본적으로"
+    },
+    {
+      "w": "ownership",
+      "m": "소유권"
+    },
+    {
+      "w": "identity",
+      "m": "정체성"
+    },
+    {
+      "w": "epistemic",
+      "m": "인식론의"
+    },
+    {
+      "w": "interfere with",
+      "m": "~을 방해하다"
+    },
+    {
+      "w": "biologically",
+      "m": "생물학적으로"
+    },
+    {
+      "w": "pressing",
+      "m": "시급한, 긴급한"
+    },
+    {
+      "w": "gather",
+      "m": "모으다"
+    },
+    {
+      "w": "shelter",
+      "m": "거처, 주거지"
+    },
+    {
+      "w": "genetic",
+      "m": "유전적인"
+    },
+    {
+      "w": "line",
+      "m": "계통, 가계"
+    },
+    {
+      "w": "absolutely",
+      "m": "절대적으로"
+    },
+    {
+      "w": "vital",
+      "m": "필수적인"
+    },
+    {
+      "w": "nothing more than",
+      "m": "단지 ~에 불과한"
+    },
+    {
+      "w": "hammock",
+      "m": "해먹, 그물 침대"
+    },
+    {
+      "w": "all day long",
+      "m": "하루 종일"
+    },
+    {
+      "w": "for a while",
+      "m": "한동안"
+    },
+    {
+      "w": "awake",
+      "m": "깨어 있는"
+    },
+    {
+      "w": "ratio",
+      "m": "비율"
+    },
+    {
+      "w": "unbalanced",
+      "m": "불균형한"
+    },
+    {
+      "w": "result in",
+      "m": "~라는 결과를 낳다"
+    },
+    {
+      "w": "debt",
+      "m": "빚, 부채"
+    },
+    {
+      "w": "wipe clean",
+      "m": "완전히 없애다"
+    },
+    {
+      "w": "innately",
+      "m": "선천적으로"
+    },
+    {
+      "w": "marked",
+      "m": "뚜렷한"
+    },
+    {
+      "w": "competition",
+      "m": "경쟁; 경쟁 제품, 경쟁자"
+    },
+    {
+      "w": "adopt",
+      "m": "채택하다"
+    },
+    {
+      "w": "aggressive",
+      "m": "공격적인, 적극적인"
+    },
+    {
+      "w": "innovation",
+      "m": "혁신"
+    },
+    {
+      "w": "strategy",
+      "m": "전략"
+    },
+    {
+      "w": "get out of",
+      "m": "~에서 벗어나다"
+    },
+    {
+      "w": "profitable",
+      "m": "수익성이 있는"
+    },
+    {
+      "w": "set oneself apart",
+      "m": "차별화하다"
+    },
+    {
+      "w": "temporarily",
+      "m": "일시적으로"
+    },
+    {
+      "w": "assume",
+      "m": "(지위 · 역할 등을) 차지하다"
+    },
+    {
+      "w": "rely upon",
+      "m": "~에 의존하다"
+    },
+    {
+      "w": "survive",
+      "m": "생존하다"
+    },
+    {
+      "w": "prosper",
+      "m": "번영하다"
+    },
+    {
+      "w": "conventional",
+      "m": "전통적인, 관습적인"
+    },
+    {
+      "w": "mainly",
+      "m": "주로"
+    },
+    {
+      "w": "geographical",
+      "m": "지리적인"
+    },
+    {
+      "w": "capacity",
+      "m": "능력, 역량"
+    },
+    {
+      "w": "existence",
+      "m": "존재"
+    },
+    {
+      "w": "regulated",
+      "m": "규제를 받는"
+    },
+    {
+      "w": "deregulation",
+      "m": "규제 완화"
+    },
+    {
+      "w": "policy",
+      "m": "정책"
+    },
+    {
+      "w": "dramatically",
+      "m": "극적으로"
+    },
+    {
+      "w": "effectiveness",
+      "m": "효과, 효력"
+    },
+    {
+      "w": "innovative",
+      "m": "혁신적인"
+    },
+    {
+      "w": "monopoly",
+      "m": "독점"
+    },
+    {
+      "w": "antitrust",
+      "m": "반(反)독점의"
+    },
+    {
+      "w": "advertising",
+      "m": "광고, 광고업"
+    },
+    {
+      "w": "in relation to",
+      "m": "~와 관련하여"
+    },
+    {
+      "w": "established",
+      "m": "이미 자리 잡은, 확립된"
+    },
+    {
+      "w": "directly",
+      "m": "직접적으로"
+    },
+    {
+      "w": "insufficient",
+      "m": "충분하지 않은"
+    },
+    {
+      "w": "recover",
+      "m": "회수하다, 되찾다"
+    },
+    {
+      "w": "amongst",
+      "m": "~사이에서"
+    },
+    {
+      "w": "practitioner",
+      "m": "종사자"
+    },
+    {
+      "w": "long-term",
+      "m": "장기적인"
+    },
+    {
+      "w": "expectation",
+      "m": "기대"
+    },
+    {
+      "w": "repetition",
+      "m": "반복"
+    },
+    {
+      "w": "argument",
+      "m": "주장, 논거"
+    },
+    {
+      "w": "creatively",
+      "m": "창의적으로"
+    },
+    {
+      "w": "present",
+      "m": "제시하다, 표현하다"
+    },
+    {
+      "w": "perception",
+      "m": "인식, 지각"
+    },
+    {
+      "w": "exploratory",
+      "m": "탐색을 위한, 입문적인"
+    },
+    {
+      "w": "cultivate",
+      "m": "육성하다"
+    },
+    {
+      "w": "promote",
+      "m": "촉진하다"
+    },
+    {
+      "w": "trial",
+      "m": "시도"
+    },
+    {
+      "w": "encourage",
+      "m": "장려하다"
+    },
+    {
+      "w": "resemble",
+      "m": "닮다"
+    },
+    {
+      "w": "fuel",
+      "m": "힘을 실어 주다, 부추기다"
+    },
+    {
+      "w": "drive",
+      "m": "움직임"
+    },
+    {
+      "w": "basis",
+      "m": "기반"
+    },
+    {
+      "w": "atmosphere",
+      "m": "대기"
+    },
+    {
+      "w": "preferably",
+      "m": "가급적이면"
+    },
+    {
+      "w": "rocky",
+      "m": "암석질의, 암석으로 된"
+    },
+    {
+      "w": "stable",
+      "m": "안정적인"
+    },
+    {
+      "w": "extreme",
+      "m": "극단적인"
+    },
+    {
+      "w": "habitable",
+      "m": "(생명체가) 거주 가능한"
+    },
+    {
+      "w": "be restricted to",
+      "m": "~에 국한되다"
+    },
+    {
+      "w": "central star",
+      "m": "중심별[성]"
+    },
+    {
+      "w": "in one's own image",
+      "m": "~의 모습을 본뜬"
+    },
+    {
+      "w": "be representative of",
+      "m": "~을 대표하다"
+    },
+    {
+      "w": "lead to",
+      "m": "~을 생기게 하다, ~로 이어지다"
+    },
+    {
+      "w": "sustain",
+      "m": "유지하다"
+    },
+    {
+      "w": "limitation",
+      "m": "한계"
+    },
+    {
+      "w": "nuanced",
+      "m": "세밀한"
+    },
+    {
+      "w": "typical of",
+      "m": "~의 전형인"
+    },
+    {
+      "w": "the vast majority of",
+      "m": "~의 대다수"
+    },
+    {
+      "w": "biomass",
+      "m": "생물량"
+    },
+    {
+      "w": "microbial",
+      "m": "미생물의"
+    },
+    {
+      "w": "considerable",
+      "m": "상당한"
+    },
+    {
+      "w": "crust",
+      "m": "지각"
+    },
+    {
+      "w": "organism",
+      "m": "유기체"
+    },
+    {
+      "w": "catch one's eye",
+      "m": "~의 눈길을 끌다"
+    },
+    {
+      "w": "exception",
+      "m": "예외"
+    },
+    {
+      "w": "command",
+      "m": "(관심을) 받다[얻다]"
+    },
+    {
+      "w": "terracentric",
+      "m": "지구 중심의"
+    },
+    {
+      "w": "orbit",
+      "m": "궤도"
+    },
+    {
+      "w": "stellar",
+      "m": "별의"
+    },
+    {
+      "w": "pillow",
+      "m": "베개"
+    },
+    {
+      "w": "captain",
+      "m": "주장"
+    },
+    {
+      "w": "free throw",
+      "m": "자유투"
+    },
+    {
+      "w": "anxiously",
+      "m": "걱정스럽게"
+    },
+    {
+      "w": "blame",
+      "m": "탓하다, 비난하다"
+    },
+    {
+      "w": "comfort",
+      "m": "위로하다"
+    },
+    {
+      "w": "encouraging",
+      "m": "격려의, 장려의"
+    },
+    {
+      "w": "convince",
+      "m": "설득하다, 납득시키다"
+    },
+    {
+      "w": "what's the point of doing",
+      "m": "~하는 것이 무슨 소용 있어?"
+    },
+    {
+      "w": "reassure",
+      "m": "안심시키다"
+    },
+    {
+      "w": "open up one's heart to",
+      "m": "~에게 마음을 열다"
+    },
+    {
+      "w": "guilt",
+      "m": "죄책감"
+    },
+    {
+      "w": "face",
+      "m": "마주하다, 직면하다"
+    },
+    {
+      "w": "harshly",
+      "m": "심하게, 호되게"
+    },
+    {
+      "w": "manage",
+      "m": "조절하다"
+    },
+    {
+      "w": "find comfort",
+      "m": "위안을 얻다"
+    },
+    {
+      "w": "can't wait to do",
+      "m": "빨리 ~하고 싶다"
+    },
+    {
+      "w": "performance",
+      "m": "경기력"
+    },
+    {
+      "w": "unbelievable",
+      "m": "믿을 수 없을 정도로 대단한"
+    }
+  ]
+}

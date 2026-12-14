@@ -33,7 +33,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 `category` 문자열은 앱의 단어장 선택 화면에서 1단계 목록이 되며, `preset_list.json`에 처음 등장한 순서대로 표시된다. 이름 규칙은 "영역 - 세부"이다.
 
 - **영단어 - 수준별** — 미취학 100/200/300 → 초등 800 → 중1·2·3 각 500 → 고등 입문 300 → 중고 1800 → 전문 400 → 전체 3000
-- **영단어 - 시험대비** — 수능, TOEIC, TOEFL, IELTS, 공무원, 편입
+- **영단어 - 시험대비** — 수능(필수 영단어, 어법 빈칸, 학년도별 수능·고3 모의고사 기출 어휘), TOEIC, TOEFL, IELTS, 공무원, 편입
 - **영단어 - 일상/실용** — 일상생활, 여행, 비즈니스
 - **영문법 예문 - 초등 / 중학 / 고등 / 주제별** — `w` 예문, `m` "[세부 분류] 해석 (포인트)"
 - **영문법 빈칸연습** — `type: fill_in_blank` 형식 (w에 `[]` 빈칸 하나, m 정답, t 해석, explanation, choices 10개)
